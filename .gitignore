@@ -1,0 +1,18 @@
+.env
+venv/
+.DS_Store
+__pycache__/
+*.pyc
+
+# dbt
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+dbt_project/.env
+dbt_project/.user.yml
+
+# raw dataset — large CSVs, see data/README.md for how to fetch them
+data/*.csv
+
+# local tool/session config — not part of the project
+.claude/
